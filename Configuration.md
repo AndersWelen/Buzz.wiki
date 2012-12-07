@@ -34,7 +34,9 @@ Buzz supports the NRPE protocol (used by Nagios, Icinga etc) by embedding the pr
 
 It can be used to fetch alarms/warnings:
 > check_nrpe -n -H 127.0.0.1 -c checkJBoss
+
 but also fetch individual values
+
 > check_nrpe -n -H 127.0.0.1 -c getValue -a 'jvmHeapMemory/JVMHeapMemory/used!11:99!200:'
 
 ### Log4J
