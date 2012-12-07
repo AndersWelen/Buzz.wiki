@@ -30,4 +30,10 @@ The Munin protocol system properties (default values within parentheses):
 * **buzz.munin.maxThreads**(5): Maximal concurrent threads
  
 ### NRPE
+TODO
+
+### Log4J
+TODO
+
 ### Mail
+TODO
