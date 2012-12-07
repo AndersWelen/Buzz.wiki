@@ -3,13 +3,21 @@ The heart of Buzz configuration is the _setup.properties_ file within the SAR ar
 
 Most of the settings to be done in Buzz are controlled by Java System Properties and can be easily be set using for example the "-D" flag when starting JBoss. It is also possible to change a lot of them in runtime using MBeans (MBean name: buzz:service=Configuration).
 
-Buzz core properties (default values within parentheses):
+Buzz core system properties (default values within parentheses):
 * **buzz.level**(5): The level of interest (1 means very basic, 10 means much details). All measurements configured in Buzz has a level. Use this value to control how much data and details you want to collect.
 * **buzz.enableBuiltInConfig**(true): Should the build-in configuration file be used?
 * **buzz.externalConfigFilename**(""): An external configuration file can be used to add and/or change the build-in configuration file. Using this option you don't have to "fiddle" with the built-in file and can more easily upgrade Buzz from one version to another.
 
 ## Protocols
+Buzz ships with the following protocols. Note that they are all (with the exception of JMX) disabled default.
+
 ### JMX
+Measuremnt values, alarms and warnings can easily be collected using the methods in the MBean "buzz:service=protocol,type=jmx".
+
+The JMX protocol system properties (default values within parentheses):
+* **buzz.jmx.enabled**(true): Should the protocol be enabled?
+* **buzz.jmx.timeToCache**(10000): How long should the values be cached
+
 ### Munin
 ### NRPE
 ### Mail
