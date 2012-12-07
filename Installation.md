@@ -1,1 +1,7 @@
+Buzz is built using Maven3. Simple run the following command to build Buzz:
+
+> mvn install
+
+The resulting SAR archive will appear under the directory _target_.
+
 Installation is really easy. Just deploy the Buzz SAR archive on the JBoss Application Server. (A tip is to read through the [Configuration](Configuration) wiki first)
