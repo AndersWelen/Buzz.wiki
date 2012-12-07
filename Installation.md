@@ -1,1 +1,1 @@
-TODO
+Installation is really easy. Just deploy the Buzz SAR archive on the JBoss Application Server. (A tip is to read through the [Configuration](Configuration) wiki first)
