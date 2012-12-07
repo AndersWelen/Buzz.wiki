@@ -12,7 +12,7 @@ Buzz core system properties (default values within parentheses):
 Buzz ships with the following protocols. Note that they are all (with the exception of JMX) disabled default.
 
 ### JMX
-Measuremnt values, alarms and warnings can easily be collected using the methods in the MBean "buzz:service=protocol,type=jmx".
+Measuremnt values, alarms and warnings can easily be collected using the methods in the MBean **buzz:service=protocol,type=jmx**.
 
 The JMX protocol system properties (default values within parentheses):
 * **buzz.jmx.enabled**(true): Should the protocol be enabled?
