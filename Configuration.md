@@ -21,9 +21,13 @@ The JMX protocol system properties (default values within parentheses):
 ### Munin
 The Munin proocol consists of a TCP Server Socket implementing the Munin protocol. The munin server needs to know of this new munin node by adding it to the **munin.conf** file:
 
-> [JBoss]
->    address 127.0.0.1
->    port 4949
+The Munin protocol system properties (default values within parentheses):
+* **buzz.munin.enabled**(false): Should the protocol be enabled?
+* **buzz.munin.name**(jboss): The identifying string sent to the Munin server
+* **buzz.munin.address**(127.0.0.1): The network address to bind to
+* **buzz.munin.port**(4949): The TCP port to bind to
+* **buzz.munin.TcpReadTimeOut**(10000): TCP read timeout
+* **buzz.munin.maxThreads**(5): Maximal concurrent threads
  
 ### NRPE
 ### Mail
