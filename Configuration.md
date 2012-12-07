@@ -5,8 +5,8 @@ Most of the settings to be done in Buzz are controlled by Java System Properties
 
 Buzz core properties (default values within parentheses):
 * **buzz.level**(5): The level of interest (1 means very basic, 10 means much details). All measurements configured in Buzz has a level. Use this value to control how much data and details you want to collect.
-* **buzz.enableBuiltInConfig**(true): XXXX
-* **buzz.externalConfigFilename**(""): XXXX
+* **buzz.enableBuiltInConfig**(true): Should the build-in configuration file be used?
+* **buzz.externalConfigFilename**(""): An external configuration file can be used to add and/or change the build-in configuration file. Using this option you don't have to "fiddle" with the built-in file and can more easily upgrade Buzz from one version to another.
 
 ### Munin
 ### NRPE
