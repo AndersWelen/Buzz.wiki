@@ -1,7 +1,7 @@
 ### Buzz Core
 The heart of Buzz configuration is the _setup.properties_ file within the SAR archive. It's a property file that perhaps isn't the easiest one to understand, but the good thing is most people would be happy with the default settings. (It's not a XML file due to the fact that a lot of management people hate XML).
 
-Most of the settings to be done in Buzz are controlled by Java System Properties and can be easily be set using for example the "-D" flag when starting JBoss.
+Most of the settings to be done in Buzz are controlled by Java System Properties and can be easily be set using for example the "-D" flag when starting JBoss. It is also possible to change a lot of them in runtime using MBeans (MBean name: buzz:service=Configuration).
 
 Buzz core properties (default values within parentheses):
 * **buzz.level**(5): The level of interest (1 means very basic, 10 means much details). All measurements configured in Buzz has a level. Use this value to control how much data and details you want to collect.
