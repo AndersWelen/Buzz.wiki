@@ -1,4 +1,4 @@
-# Buzz common
+# Buzz Common
 # Munin
 # NRPE
 # JMX
