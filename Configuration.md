@@ -12,12 +12,18 @@ Buzz core system properties (default values within parentheses):
 Buzz ships with the following protocols. Note that they are all (with the exception of JMX) disabled default.
 
 ### JMX
-Measuremnt values, alarms and warnings can easily be collected using the methods in the MBean **buzz:service=protocol,type=jmx**.
+Measurement values, alarms and warnings can easily be collected using the methods in the MBean **buzz:service=protocol,type=jmx**.
 
 The JMX protocol system properties (default values within parentheses):
 * **buzz.jmx.enabled**(true): Should the protocol be enabled?
 * **buzz.jmx.timeToCache**(10000): How long should the values be cached
 
 ### Munin
+The Munin proocol consists of a TCP Server Socket implementing the Munin protocol. The munin server needs to know of this new munin node by adding it to the **munin.conf** file:
+
+> [JBoss]
+>    address 127.0.0.1
+>    port 4949
+ 
 ### NRPE
 ### Mail
