@@ -19,7 +19,7 @@ The JMX protocol system properties (default values within parentheses):
 * **buzz.jmx.timeToCache**(10000): How long should the values be cached
 
 ### Munin
-The Munin proocol consists of a TCP Server Socket implementing the Munin protocol. The munin server needs to know of this new munin node by adding it to the **munin.conf** file:
+The [Munin](http://munin-monitoring.org/) protocol consists of a TCP Server Socket implementing the Munin protocol. The munin server needs to know of this new munin node by adding it to the **munin.conf** file:
 
 The Munin protocol system properties (default values within parentheses):
 * **buzz.munin.enabled**(false): Should the protocol be enabled?
