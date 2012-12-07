@@ -1,1 +1,1 @@
-[Introduction](Introduction/)
+[Introduction](https://github.com/AndersWelen/Buzz/wiki/Introduction)
