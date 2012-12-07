@@ -3,8 +3,8 @@ The heart of Buzz configuration is the _setup.properties_ file within the SAR ar
 
 Most of the settings to be done in Buzz are controlled by Java System Properties and can be easily be set using for example the "-D" flag when starting JBoss.
 
-Buzz core properties (default values in parentheses):
-* **buzz.level**(5): XXXX
+Buzz core properties (default values within parentheses):
+* **buzz.level**(5): The level of interest (1 means **very** basic, 10 means **much** details). All measurements configured in Buzz has a level. Use this value to control how data you want to collect.
 * **buzz.enableBuiltInConfig**(true): XXXX
 * **buzz.externalConfigFilename**(""): XXXX
 
