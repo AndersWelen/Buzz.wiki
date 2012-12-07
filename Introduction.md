@@ -4,6 +4,6 @@ Buzz is **NOT** a complete monitoring tool. It's a more of a platform to easily 
 
 Some key _ideas_ behind Buzz has been:
 * Genuine, automatic discovery (Auto discovery is actually performed for **each** call in runtime)
-* Easy to deploy (It's is the exact same SAR deployment artifact for all version of JBoss)
 * Support for JBoss 4,5,6 and 7 (Should also work for EAP versions)
+* Easy to deploy (It's is the exact same SAR deployment artifact for all version of JBoss)
 
