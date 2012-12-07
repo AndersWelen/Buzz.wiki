@@ -1,4 +1,4 @@
-Buzz is built using Maven3. Simple download the source and run the following command to build Buzz:
+Buzz is built using [Maven 3](http://maven.apache.org/ref/3.0/). Simple download the source and run the following command to build Buzz:
 
 > mvn install
 
