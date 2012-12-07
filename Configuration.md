@@ -8,7 +8,8 @@ Buzz core properties (default values within parentheses):
 * **buzz.enableBuiltInConfig**(true): Should the build-in configuration file be used?
 * **buzz.externalConfigFilename**(""): An external configuration file can be used to add and/or change the build-in configuration file. Using this option you don't have to "fiddle" with the built-in file and can more easily upgrade Buzz from one version to another.
 
+## Protocols
+### JMX
 ### Munin
 ### NRPE
-### JMX
 ### Mail
