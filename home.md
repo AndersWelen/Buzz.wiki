@@ -10,6 +10,7 @@ Some key _ideas_ behind Buzz has been:
 Documentation:
 * [Installation](https://github.com/AndersWelen/Buzz/wiki/Installation)
 * [Configuration](https://github.com/AndersWelen/Buzz/wiki/Configuration)
+* [Typehandlers](https://github.com/AndersWelen/Buzz/wiki/Typehandlers)
 * [Protocols](https://github.com/AndersWelen/Buzz/wiki/Protocols)
 
 * [TODO](https://github.com/AndersWelen/Buzz/wiki/TODO)
