@@ -39,6 +39,13 @@ but also fetch individual values
 
 > check_nrpe -n -H 127.0.0.1 -c getValue -a 'jvmHeapMemory/JVMHeapMemory/used!11:99!200:'
 
+The NRPE protocol system properties (default values within parentheses):
+* **buzz.nrpe.enabled**(false): Should the protocol be enabled?
+* **buzz.nrpe.address**(127.0.0.1): The network address to bind to
+* **buzz.nrpe.port**(5666): The TCP port to bind to
+* **buzz.nrpe.acceptedHosts**(127.0.0.1): List of hosts to accept calls from
+* **buzz.nrpe.useSSL**(false): Use SSL? (Not implemented yet!)
+
 ### Log4J
 TODO
 
