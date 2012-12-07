@@ -32,10 +32,14 @@ The Munin protocol system properties (default values within parentheses):
 ### NRPE
 Buzz supports the NRPE protocol (used by Nagios, Icinga etc) by embedding the project [JNRPE](http://jnrpe.sourceforge.net).
 
-It can be used to fetch alarms/warnings:
+Fetching alarms/warnings:
 > check_nrpe -n -H 127.0.0.1 -c checkJBoss
 
-but also fetch individual values
+Fetching individual values
+
+> check_nrpe -n -H 127.0.0.1 -c getValue -a 'jvmHeapMemory/JVMHeapMemory/used'
+
+Fetching individual values with check
 
 > check_nrpe -n -H 127.0.0.1 -c getValue -a 'jvmHeapMemory/JVMHeapMemory/used!11:99!200:'
 
