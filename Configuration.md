@@ -51,7 +51,15 @@ The NRPE protocol system properties (default values within parentheses):
 * **buzz.nrpe.useSSL**(false): Use SSL? (Not implemented yet!)
 
 ### Log4J
-TODO
+Measurements, warnings and alarms can be logged using log4j. Use the standard logging setup in the application server to control the output.
+
+The Log4j protocol system properties (default values within parentheses):
+* **buzz.log4j.enabled**(false): Should the protocol be enabled?
+* **buzz.log4j.sleepTime**(60000): Time (ms) to wait between checks
+* **buzz.log4j.logPrefix**("Message from Buzz: "): Log prefix string
+* **buzz.log4j.logValues**(true): Log measurements?
+* **buzz.log4j.logWarnings**(true): Log warnings?
+* **buzz.log4j.logAlarms**(true): Log alarms?
 
 ### Mail
 TODO
