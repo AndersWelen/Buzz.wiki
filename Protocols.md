@@ -1,4 +1,0 @@
-* Munin
-* NRPE
-* JMX
-* Mail
