@@ -1,6 +1,6 @@
 Buzz is a monitoring framework for the JBoss Application Server. It started of as a [Munin](http://munin-monitoring.org/) plugin, but has evolved into supporting several other protocols (like Nagios/NRPE etc).
 
-Buzz is **NOT** a complete monitoring tool. It's a more of a platform to easily provide such system with information from within the JBoss Application Server. It's based on experience of what is really needed from customers (that often already has a monitoring system in place).
+Buzz is **NOT** a complete monitoring tool. It's a more of a platform to easily provide such systems with information from within the JBoss Application Server. It's based on experience of what is really needed from customers (that often already has a monitoring system in place).
 
 Some key _ideas_ behind Buzz has been:
 * Genuine, automatic discovery (Auto discovery is actually performed for **each** call in runtime)
