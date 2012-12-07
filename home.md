@@ -12,6 +12,5 @@ Documentation:
 * [Configuration](https://github.com/AndersWelen/Buzz/wiki/Configuration)
 * [Typehandlers](https://github.com/AndersWelen/Buzz/wiki/Typehandlers)
 * [Protocols](https://github.com/AndersWelen/Buzz/wiki/Protocols)
-
 * [TODO](https://github.com/AndersWelen/Buzz/wiki/TODO)
 * [FAQ](https://github.com/AndersWelen/Buzz/wiki/FAQ)
