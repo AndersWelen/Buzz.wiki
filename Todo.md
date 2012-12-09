@@ -1,5 +1,6 @@
 For the future:
 * Better documentation
+* Possible to group data from other _measurementsunits_ into new ones (Like collecting all _in_use_connection_ for all datasources into one collection)
 * Munin TLS support
 * NRPE SSL support
 * SNMP Traps
