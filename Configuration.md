@@ -21,6 +21,12 @@ The JMX protocol system properties (default values within parentheses):
 ### Munin
 The [Munin](http://munin-monitoring.org/) protocol consists of a TCP Server Socket implementing the Munin protocol. The munin server needs to know of this new munin node by adding it to the **munin.conf** file:
 
+<pre>
+[JBoss]
+    address myserver.welen.net
+    port 4949
+</pre>
+
 The Munin protocol system properties (default values within parentheses):
 * **buzz.munin.enabled**(false): Should the protocol be enabled?
 * **buzz.munin.name**(jboss): The identifying string sent to the Munin server
