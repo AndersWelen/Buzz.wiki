@@ -27,6 +27,8 @@ The [Munin](http://munin-monitoring.org/) protocol consists of a TCP Server Sock
     port 4949
 </pre>
 
+The default interval for Munin is 5 minutes. Since version 2 there are a new setting **update_rate** that can be used to change that interval. It's not that simple though so please read the following [article](http://translate.google.com/translate?sl=auto&tl=en&js=n&prev=_t&hl=en&ie=UTF-8&eotf=1&u=http%3A%2F%2Fpellelatarte.fr%2F2012%2F11%2Fmunin-configurer-le-temps-de-rafraichissement%2F).
+
 The Munin protocol system properties (default values within parentheses):
 * **buzz.munin.enabled**(false): Should the protocol be enabled?
 * **buzz.munin.name**(jboss): The identifying string sent to the Munin server
