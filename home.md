@@ -13,3 +13,5 @@ Documentation:
 * [Configuration](https://github.com/AndersWelen/Buzz/wiki/Configuration)
 * [TODO](https://github.com/AndersWelen/Buzz/wiki/TODO)
 * [FAQ](https://github.com/AndersWelen/Buzz/wiki/FAQ)
+
+The project are using the branch model described here: http://nvie.com/posts/a-successful-git-branching-model/
