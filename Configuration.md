@@ -51,8 +51,8 @@ Some measurements needs to be enabled in various JBoss versions. Here is a list 
 * Hibernate: Statistics
 <pre>
        persistance.xml
-                       <property name="jboss.entity.manager.factory.jndi.name" value="java:/XXX"/>
-                       <property name="hibernate.generate_statistics" value="true"/>
+                       &lt;property name="jboss.entity.manager.factory.jndi.name" value="java:/XXX"/&gt;
+                       &lt;property name="hibernate.generate_statistics" value="true"/&gt;
 
        hibernate.properties
                        hibernate.session_factory_name=java:/XXX
