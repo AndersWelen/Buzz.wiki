@@ -44,6 +44,10 @@ Some measurements needs to be enabled in various JBoss versions. Here is a list 
            &lt;/bean&gt;
            ...
 </pre>
+* JBoss 7: JTS statistics
+<pre>
+  CLI command: /subsystem=transactions/:write-attribute(name=enable-statistics, value=true)
+</pre>
 
 ## Protocols
 Buzz ships with the following protocols. Note that they are all (with the exception of JMX) disabled default.
