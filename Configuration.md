@@ -8,6 +8,32 @@ Buzz core system properties (default values within parentheses):
 * **buzz.enableBuiltInConfig**(true): Should the build-in configuration file be used?
 * **buzz.externalConfigFilename**(""): An external configuration file can be used to add and/or change the build-in configuration file. Using this option you don't have to "fiddle" with the built-in file and can more easily upgrade Buzz from one version to another.
 
+Some measurements needs to be enabled in various JBoss versions. Here is a list of them
+
+* JBoss 4: JTS statistics
+<pre>
+     File: $JBOSS_HOME/server/XXX/conf/jboss-service.xml
+     ...
+           &lt;mbean code="com.arjuna.ats.jbossatx.jta.TransactionManagerService"
+                 name="jboss:service=TransactionManager"&gt;
+                &lt;attribute name="TransactionTimeout"&gt;300&lt;/attribute&gt;
+                &lt;attribute name="ObjectStoreDir"&gt;${jboss.server.data.dir}/tx-object-store&lt;/attribute&gt;
+                &lt;attribute name="StatisticsEnabled"&gt;true&lt;/attribute&gt;
+           &lt;/mbean&gt;
+     ...
+</pre>
+* JBoss 4: JTS statistics
+<pre>
+       File: $JBOSS_HOME/server/XXX/deploy/transaction-jboss-beans.xml
+           ...
+           &lt;bean name="TransactionManager" class="com.arjuna.ats.jbossatx.jta.TransactionManagerService"&gt;
+           ...
+               &lt;property name="statisticsEnabled"&gt;true&lt;/property&gt;
+           ...
+           &lt;/bean&gt;
+           ...
+</pre>
+
 ## Protocols
 Buzz ships with the following protocols. Note that they are all (with the exception of JMX) disabled default.
 
