@@ -58,6 +58,7 @@ Some measurements needs to be enabled in various JBoss versions. Here is a list 
                        hibernate.session_factory_name=java:/XXX
                        hibernate.generate_statistics=true
 </pre>
+
 ## Protocols
 Buzz ships with the following protocols. Note that they are all (with the exception of JMX) disabled default.
 
