@@ -48,7 +48,16 @@ Some measurements needs to be enabled in various JBoss versions. Here is a list 
 <pre>
   CLI command: /subsystem=transactions/:write-attribute(name=enable-statistics, value=true)
 </pre>
+* Hibernate: Statistics
+<pre>
+       persistance.xml
+                       <property name="jboss.entity.manager.factory.jndi.name" value="java:/XXX"/>
+                       <property name="hibernate.generate_statistics" value="true"/>
 
+       hibernate.properties
+                       hibernate.session_factory_name=java:/XXX
+                       hibernate.generate_statistics=true
+</pre>
 ## Protocols
 Buzz ships with the following protocols. Note that they are all (with the exception of JMX) disabled default.
 
