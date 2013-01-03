@@ -128,6 +128,6 @@ The mail protocol system properties (default values within parentheses):
 * **buzz.mail.sleepTime**(60000): Time (ms) to wait between checks
 * **buzz.mail.JNDIName**("java:Mail"): The JNDI name of the mail service
 * **buzz.mail.fromAddress**("buzz.mail.plugin@somewhere.in.space"): The "From" value in the email
-* **buzz.mail.ToAddresses**("to@someone.that.bother"): A list of email addresses to sent to
+* **buzz.mail.ToAddresses**("to@someone.that.bother"): A list of email addresses to send to
 * **buzz.mail.serverId**(localhost): The email server
 * **buzz.mail.subject**(Buzz mail plugin warnings/errors from server: %serverId%): The email "subject" 
