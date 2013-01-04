@@ -102,7 +102,7 @@ Fetching individual values with check
 
 > check_nrpe -n -H 127.0.0.1 -c getValue -a 'jvmHeapMemory/JVMHeapMemory/used!11:99!200:'
 
-Use the MBean **buzz:service=protocol,type=jmx** to find out the actual measurements (like jvmHeapMemory/JVMHeapMemory/used in the examples above.
+Use the MBean **buzz:service=protocol,type=jmx** to find out the actual measurement (like "jvmHeapMemory/JVMHeapMemory/used" in the examples above).
 
 The NRPE protocol system properties (default values within parentheses):
 * **buzz.nrpe.enabled**(false): Should the protocol be enabled?
