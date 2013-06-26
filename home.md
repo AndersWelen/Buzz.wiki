@@ -4,7 +4,7 @@ Buzz is **NOT** a complete monitoring tool. It's a more of a platform to easily 
 
 Some key _ideas_ behind Buzz has been:
 * Genuine, automatic discovery (Auto discovery is actually performed for **each** call in runtime)
-* Supports the following JBoss versions (Should also work for EAP versions)
+* Supports the following JBoss/Wildfly versions (Should also work for EAP versions)
  * 4.2.x
  * 5.x
  * 6.x
