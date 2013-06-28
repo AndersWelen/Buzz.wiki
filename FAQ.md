@@ -1,4 +1,4 @@
-### Why should we monitor JBoss? We just check that the process is running!
+### Why should we monitor the internals of the Application Server? We just check that the process is running!
 If you ask, then you shouldn’t. Ignorance is a bliss.
 
 ### I'm getting errors/warnings deploying Buzz to EAP_4.3.0.GA and SOA-P_4.3.0.
