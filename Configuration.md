@@ -44,7 +44,7 @@ Some measurements needs to be enabled in various Application Server versions. He
            &lt;/bean&gt;
            ...
 </pre>
-* JBoss 7: JTS statistics
+* JBoss/WildFly 7: JTS statistics
 <pre>
   CLI command: /subsystem=transactions/:write-attribute(name=enable-statistics, value=true)
 </pre>
