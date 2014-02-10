@@ -5,3 +5,4 @@ For the future:
 * Munin TLS support
 * NRPE SSL support
 * SNMP Traps
+* WildFly support
