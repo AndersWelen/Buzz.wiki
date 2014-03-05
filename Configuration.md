@@ -10,7 +10,7 @@ Buzz core system properties (default values within parentheses):
 
 Some measurements needs to be enabled in various Application Server versions. Here is a list of them
 
-* JBoss 4: JTS statistics
+* JBoss 4: JTA statistics
 <pre>
      File: $JBOSS_HOME/server/XXX/conf/jboss-service.xml
      ...
@@ -22,7 +22,7 @@ Some measurements needs to be enabled in various Application Server versions. He
            &lt;/mbean&gt;
      ...
 </pre>
-* JBoss 5: JTS statistics
+* JBoss 5: JTA statistics
 <pre>
        File: $JBOSS_HOME/server/XXX/deploy/transaction-jboss-beans.xml
            ...
@@ -33,7 +33,7 @@ Some measurements needs to be enabled in various Application Server versions. He
            &lt;/bean&gt;
            ...
 </pre>
-* JBoss 6: JTS statistics
+* JBoss 6: JTA statistics
 <pre>
        File: $JBOSS_HOME/server/XXX/deploy/transaction-jboss-beans.xml
            ...
@@ -44,7 +44,7 @@ Some measurements needs to be enabled in various Application Server versions. He
            &lt;/bean&gt;
            ...
 </pre>
-* JBoss 7/WildFly 8: JTS statistics
+* JBoss 7/WildFly 8: JTA statistics
 <pre>
   CLI command: /subsystem=transactions/:write-attribute(name=enable-statistics, value=true)
 </pre>
