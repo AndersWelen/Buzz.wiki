@@ -8,7 +8,9 @@ Some key _ideas_ behind Buzz has been:
  * 4.2.x
  * 5.x
  * 6.x
- * 7.x (Note, there is an [issue](https://github.com/AndersWelen/Buzz/issues/1) with 7.1.1)
+ * 7.x
+   * 7.0.0 needs un-commenting stuff in the setup.properties file
+    * 7.1.1 have an [issue](https://github.com/AndersWelen/Buzz/issues/1)
 * JRE 1.5 or later
 * Easy to deploy (It's is the exact same SAR deployment artifact for all version of JBoss)
 
